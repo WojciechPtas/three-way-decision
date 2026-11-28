@@ -1,0 +1,7 @@
+.venv/
+experiments/openml-cache/
+experiments/uci-cache/
+experiments/results/
+experiments/__pycache__/
+__pycache__/
+*.egg-info/

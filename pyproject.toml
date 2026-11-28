@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "three_way_decision"
+version = "0.1.0"
+description = "Meta-aware cascades of classifiers and regressors with three-way (accept/defer) decisions"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3"]
+
+[tool.setuptools]
+py-modules = ["cascades", "cascades_regressors"]
